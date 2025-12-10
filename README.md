@@ -260,3 +260,5 @@ and access permissions (x) to the directory structure the socket resides in.
 [circleci]: https://circleci.com/gh/prometheus/blackbox_exporter
 [hub]: https://hub.docker.com/r/prom/blackbox-exporter/
 [quay]: https://quay.io/repository/prometheus/blackbox-exporter
+
+<!-- Dummy change for testing PR workflow -->
