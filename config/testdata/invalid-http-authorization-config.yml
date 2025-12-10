@@ -1,0 +1,8 @@
+modules:
+  http_test:
+    prober: http
+    timeout: 5s
+    http:
+      authorization:
+        credentials: "secret-token"
+        credentials_file: "/path/to/credentials"
