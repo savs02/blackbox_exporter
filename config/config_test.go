@@ -120,6 +120,10 @@ func TestLoadBadConfigs(t *testing.T) {
 			input: "testdata/invalid-http-body-config.yml",
 			want:  `error parsing config file: setting body and body_file both are not allowed`,
 		},
+		{
+			input: "testdata/invalid-http-authorization-credentials.yml",
+			want:  "error parsing config file: at most one of authorization credentials & credentials_file must be configured",
+		},
 	}
 	for _, test := range tests {
 		t.Run(test.input, func(t *testing.T) {
